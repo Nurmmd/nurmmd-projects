@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NAMPULA SUPER MART — Qualidade, variedade e economia num só lugar. Supermercado moderno em Nampula, Moçambique, com produtos frescos, ambiente agradável e preços justos.">
+  <meta name="keywords" content="supermercado, NAMPULA SUPER MART, Nampula, Moçambique, qualidade, frutas, verduras, economia, compras">
+  <meta name="author" content="NAMPULA SUPER MART">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="NAMPULA SUPER MART | Qualidade que enche o seu carrinho">
+  <meta property="og:description" content="No NAMPULA SUPER MART, qualidade, variedade e economia encontram-se num só lugar.">
+  <meta property="og:type" content="website">
+  <title>NAMPULA SUPER MART | Qualidade que enche o seu carrinho</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo" aria-label="NAMPULA SUPER MART - Página inicial">
+        <span class="logo-icon">N</span>
+        <span class="logo-text">
+          <strong>NAMPULA</strong>
+          <small>SUPER MART</small>
+        </span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link">Início</a></li>
+          <li><a href="#sobre" class="nav-link">Sobre Nós</a></li>
+          <li><a href="#produtos" class="nav-link">Produtos</a></li>
+          <li><a href="#vantagens" class="nav-link">Vantagens</a></li>
+          <li><a href="#galeria" class="nav-link">Galeria</a></li>
+          <li><a href="#contactos" class="nav-link">Contactos</a></li>
+        </ul>
+      </nav>
+      <a href="#contactos" class="btn btn-primary header-cta">Visite-nos</a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <nav class="mobile-nav">
+      <ul>
+        <li><a href="#inicio" class="mobile-link">Início</a></li>
+        <li><a href="#sobre" class="mobile-link">Sobre Nós</a></li>
+        <li><a href="#produtos" class="mobile-link">Produtos</a></li>
+        <li><a href="#vantagens" class="mobile-link">Vantagens</a></li>
+        <li><a href="#galeria" class="mobile-link">Galeria</a></li>
+        <li><a href="#contactos" class="mobile-link">Contactos</a></li>
+      </ul>
+      <a href="#contactos" class="btn btn-primary mobile-cta">Visite-nos</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero com slideshow automático -->
+    <section class="hero" id="inicio">
+      <div class="hero-bg">
+        <div class="hero-slider" id="hero-slider">
+          <div class="hero-slide active">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1920&q=80" alt="Frutas e vegetais frescos no supermercado" class="hero-img">
+          </div>
+          <div class="hero-slide">
+            <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=1920&q=80" alt="Corredor moderno do supermercado" class="hero-img">
+          </div>
+          <div class="hero-slide">
+            <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=1920&q=80" alt="Prateleiras organizadas com produtos" class="hero-img">
+          </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-slider-dots" id="hero-dots" aria-hidden="true">
+          <button class="hero-dot active" data-slide="0" aria-label="Imagem 1"></button>
+          <button class="hero-dot" data-slide="1" aria-label="Imagem 2"></button>
+          <button class="hero-dot" data-slide="2" aria-label="Imagem 3"></button>
+        </div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-badge" data-aos="fade-down" data-aos-delay="100">
+          <span>Supermercado de Confiança</span>
+        </div>
+        <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+          QUALIDADE QUE ENCHE<br>O SEU CARRINHO.
+        </h1>
+        <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+          No NAMPULA SUPER MART, qualidade, variedade e economia encontram-se num só lugar.
+        </p>
+        <div class="hero-buttons" data-aos="fade-up" data-aos-delay="400">
+          <a href="#sobre" class="btn btn-primary">Conheça o NAMPULA</a>
+          <a href="#vantagens" class="btn btn-outline">Descubra as nossas vantagens</a>
+        </div>
+      </div>
+      <div class="hero-scroll" data-aos="fade-up" data-aos-delay="600">
+        <a href="#sobre" aria-label="Descer para a próxima secção">
+          <span class="scroll-line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section class="about" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-image" data-aos="fade-right" data-aos-duration="800">
+            <div class="about-img-wrapper">
+              <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=800&q=80" alt="Interior moderno do NAMPULA SUPER MART">
+            </div>
+            <div class="about-accent"></div>
+          </div>
+          <div class="about-content" data-aos="fade-left" data-aos-duration="800">
+            <span class="section-label">Sobre Nós</span>
+            <h2 class="section-title">Muito mais do que um supermercado.</h2>
+            <p class="about-text">
+              No NAMPULA SUPER MART, acreditamos que fazer compras deve ser uma experiência agradável. Trabalhamos para oferecer variedade, qualidade e um ambiente pensado para proporcionar comodidade e satisfação aos nossos clientes.
+            </p>
+            <p class="about-text">
+              Selecionamos cuidadosamente cada produto, priorizando frescura, origem e valor justo. Do corredor de frutas e verduras às prateleiras de mercearia, cada detalhe é pensado para que a sua visita seja prática, agradável e completa.
+            </p>
+            <div class="about-stats">
+              <div class="stat-item">
+                <span class="stat-number" data-count="15">0</span>
+                <span class="stat-label">Anos de experiência</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-count="5000">0</span>
+                <span class="stat-label">Produtos disponíveis</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number" data-count="98">0</span>
+                <span class="stat-label">% Clientes satisfeitos</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categorias / Produtos -->
+    <section class="categories" id="produtos">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">As Nossas Categorias</span>
+          <h2 class="section-title">Tudo o que precisa, num só lugar</h2>
+          <p class="section-desc">Explore a nossa seleção cuidadosa de produtos frescos e de qualidade para o seu dia a dia.</p>
+        </div>
+        <div class="categories-grid">
+          <article class="category-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=600&q=80" alt="Frutas e verduras frescas">
+            </div>
+            <div class="category-info">
+              <h3>Frutas e Verduras</h3>
+              <p>Frescura diária selecionada com cuidado</p>
+            </div>
+          </article>
+          <article class="category-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1625772299848-391b6a87d7b3?auto=format&fit=crop&w=600&q=80" alt="Bebidas variadas">
+            </div>
+            <div class="category-info">
+              <h3>Bebidas</h3>
+              <p>Refrigerantes, sucos, águas e muito mais</p>
+            </div>
+          </article>
+          <article class="category-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1584473457409-ae817ec31d6e?auto=format&fit=crop&w=600&q=80" alt="Produtos de mercearia">
+            </div>
+            <div class="category-info">
+              <h3>Mercearia</h3>
+              <p>Essenciais para a sua despensa</p>
+            </div>
+          </article>
+          <article class="category-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=600&q=80" alt="Produtos de higiene">
+            </div>
+            <div class="category-info">
+              <h3>Higiene</h3>
+              <p>Cuidado pessoal e bem-estar</p>
+            </div>
+          </article>
+          <article class="category-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=600&q=80" alt="Produtos de limpeza">
+            </div>
+            <div class="category-info">
+              <h3>Limpeza</h3>
+              <p>Para um lar sempre impecável</p>
+            </div>
+          </article>
+          <article class="category-card" data-aos="fade-up" data-aos-delay="350">
+            <div class="category-img">
+              <img src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=600&q=80" alt="Produtos congelados">
+            </div>
+            <div class="category-info">
+              <h3>Congelados</h3>
+              <p>Praticidade e sabor preservados</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vantagens (com mais animações leves) -->
+    <section class="advantages" id="vantagens">
+      <div class="advantages-bg-decor" aria-hidden="true">
+        <span class="deco-circle deco-1"></span>
+        <span class="deco-circle deco-2"></span>
+        <span class="deco-circle deco-3"></span>
+      </div>
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">Porquê o NAMPULA?</span>
+          <h2 class="section-title">Porquê escolher o NAMPULA SUPER MART?</h2>
+          <p class="section-desc">Quatro razões que fazem a diferença na sua experiência de compras.</p>
+        </div>
+        <div class="advantages-grid">
+          <article class="advantage-card" data-aos="fade-up" data-aos-delay="100">
+            <span class="advantage-num" aria-hidden="true">01</span>
+            <div class="advantage-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3>Qualidade Garantida</h3>
+            <p>Selecionamos produtos com rigor, priorizando frescura, procedência e padrões elevados de qualidade em cada secção.</p>
+            <span class="advantage-line" aria-hidden="true"></span>
+          </article>
+          <article class="advantage-card" data-aos="fade-up" data-aos-delay="200">
+            <span class="advantage-num" aria-hidden="true">02</span>
+            <div class="advantage-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M4 7h16M4 12h16M4 17h10"/>
+              </svg>
+            </div>
+            <h3>Grande Variedade</h3>
+            <p>Milhares de referências em frutas, mercearia, bebidas, higiene, limpeza e congelados para todas as suas necessidades.</p>
+            <span class="advantage-line" aria-hidden="true"></span>
+          </article>
+          <article class="advantage-card" data-aos="fade-up" data-aos-delay="300">
+            <span class="advantage-num" aria-hidden="true">03</span>
+            <div class="advantage-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+              </svg>
+            </div>
+            <h3>Ambiente Agradável</h3>
+            <p>Espaços organizados, iluminação cuidada e atendimento atento para que as suas compras sejam práticas e confortáveis.</p>
+            <span class="advantage-line" aria-hidden="true"></span>
+          </article>
+          <article class="advantage-card" data-aos="fade-up" data-aos-delay="400">
+            <span class="advantage-num" aria-hidden="true">04</span>
+            <div class="advantage-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3>Economia e Conveniência</h3>
+            <p>Preços justos, promoções regulares e tudo o que precisa num só espaço, perto de si e pensado para o seu dia a dia.</p>
+            <span class="advantage-line" aria-hidden="true"></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria -->
+    <section class="gallery" id="galeria">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">Galeria</span>
+          <h2 class="section-title">Um olhar sobre o NAMPULA SUPER MART</h2>
+          <p class="section-desc">Ambiente, produtos e a experiência que preparamos para si.</p>
+        </div>
+        <div class="gallery-grid">
+          <div class="gallery-item gallery-item--large" data-aos="zoom-in" data-aos-delay="100">
+            <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?auto=format&fit=crop&w=900&q=80" alt="Corredor de produtos frescos">
+            <div class="gallery-overlay">
+              <span>Produtos Frescos</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="zoom-in" data-aos-delay="150">
+            <img src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?auto=format&fit=crop&w=600&q=80" alt="Prateleiras organizadas">
+            <div class="gallery-overlay">
+              <span>Ambiente Organizado</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="zoom-in" data-aos-delay="200">
+            <img src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=600&q=80" alt="Frutas coloridas">
+            <div class="gallery-overlay">
+              <span>Frutas Selecionadas</span>
+            </div>
+          </div>
+          <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=600&q=80" alt="Vegetais frescos">
+            <div class="gallery-overlay">
+              <span>Verduras do Dia</span>
+            </div>
+          </div>
+          <div class="gallery-item gallery-item--wide" data-aos="zoom-in" data-aos-delay="300">
+            <img src="https://images.unsplash.com/photo-1534723452862-4c874018d66d?auto=format&fit=crop&w=900&q=80" alt="Secção de mercearia">
+            <div class="gallery-overlay">
+              <span>Mercearia Completa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta" id="cta">
+      <div class="container">
+        <div class="cta-content" data-aos="fade-up">
+          <h2 class="cta-title">O QUE PRECISA PARA O SEU DIA ESTÁ AQUI!</h2>
+          <p class="cta-text">Venha descobrir uma nova experiência de compras no NAMPULA SUPER MART.</p>
+          <a href="#contactos" class="btn btn-white">Visite-nos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contactos (com mais animações) -->
+    <section class="contact" id="contactos">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">Contactos</span>
+          <h2 class="section-title">Estamos perto de si.</h2>
+          <p class="section-desc">Visite-nos ou entre em contacto. Estamos prontos para o receber.</p>
+        </div>
+        <div class="contact-grid">
+          <div class="contact-info" data-aos="fade-right">
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="0">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                  <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Localização</h3>
+                <p>Av. Principal, 123<br>Centro Comercial Norte<br>Nampula — Moçambique</p>
+              </div>
+            </div>
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Telefone</h3>
+                <p><a href="tel:+258210000000">+258 21 000 000</a></p>
+              </div>
+            </div>
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="200">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"/>
+                </svg>
+              </div>
+              <div>
+                <h3>WhatsApp</h3>
+                <p><a href="https://wa.me/258840000000" target="_blank" rel="noopener noreferrer">+258 84 000 0000</a></p>
+              </div>
+            </div>
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="300">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <div>
+                <h3>Horário</h3>
+                <p>Segunda a Sábado: 08h00 – 21h00<br>Domingo: 09h00 – 19h00</p>
+              </div>
+            </div>
+          </div>
+          <div class="contact-social" data-aos="fade-left">
+            <h3>Siga-nos nas redes</h3>
+            <p>Fique a par de novidades, promoções e dicas do NAMPULA SUPER MART.</p>
+            <div class="social-links">
+              <a href="https://facebook.com/nampulasupermart" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--fb" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                <span>Facebook</span>
+              </a>
+              <a href="https://instagram.com/nampulasupermart" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--ig" aria-label="Instagram">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="18" cy="6" r="1.5" fill="currentColor" stroke="none"/>
+                </svg>
+                <span>Instagram</span>
+              </a>
+              <a href="https://wa.me/258840000000" target="_blank" rel="noopener noreferrer" class="social-btn social-btn--wa" aria-label="WhatsApp">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                  <path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.123 1.533 5.85L.057 23.43a.5.5 0 00.61.61l5.58-1.476A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.893 0-3.68-.5-5.23-1.38l-.375-.225-3.92 1.036 1.05-3.83-.245-.39A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+                </svg>
+                <span>WhatsApp</span>
+              </a>
+            </div>
+            <div class="share-box">
+              <p>Partilhe o NAMPULA SUPER MART:</p>
+              <div class="share-buttons">
+                <button type="button" class="share-btn share-btn--fb" data-share="facebook" aria-label="Partilhar no Facebook">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                </button>
+                <button type="button" class="share-btn share-btn--wa" data-share="whatsapp" aria-label="Partilhar no WhatsApp">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                  </svg>
+                </button>
+                <button type="button" class="share-btn share-btn--copy" data-share="copy" aria-label="Copiar link">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2"/>
+                    <path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="logo footer-logo">
+            <span class="logo-icon">N</span>
+            <span class="logo-text">
+              <strong>NAMPULA</strong>
+              <small>SUPER MART</small>
+            </span>
+          </a>
+          <p class="footer-desc">
+            Qualidade, variedade e economia num só lugar. O supermercado pensado para o seu dia a dia.
+          </p>
+        </div>
+        <div class="footer-nav">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre Nós</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#vantagens">Vantagens</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#contactos">Contactos</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="tel:+258210000000">+258 21 000 000</a></li>
+            <li><a href="https://wa.me/258840000000" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+            <li>Av. Principal, 123 — Nampula</li>
+          </ul>
+        </div>
+        <div class="footer-social">
+          <h4>Redes Sociais</h4>
+          <div class="footer-social-links">
+            <a href="https://facebook.com/nampulasupermart" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://instagram.com/nampulasupermart" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                <circle cx="12" cy="12" r="4"/>
+                <circle cx="18" cy="6" r="1.5" fill="currentColor" stroke="none"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/258840000000" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> NAMPULA SUPER MART. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
