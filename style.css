@@ -289,7 +289,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .menu-toggle.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
 .menu-toggle.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
-/* ========== MOBILE MENU (FUNDO DESFOCADO E OPACO) ========== */
+/* ========== MOBILE MENU ========== */
 .mobile-menu {
   position: fixed;
   inset: 0;
@@ -635,6 +635,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   position: relative;
   height: 210px;
   overflow: hidden;
+  background: var(--gray-100);
 }
 .category-img img {
   width: 100%; height: 100%;
@@ -810,6 +811,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   border-radius: var(--radius);
   overflow: hidden;
   cursor: default;
+  background: var(--gray-100);
 }
 .gallery-item--large { grid-column: span 2; grid-row: span 2; }
 .gallery-item--wide { grid-column: span 2; }
