@@ -96,32 +96,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  // ---- Intersection Observer for reveals ----
-  const revealEls = document.querySelectorAll('.reveal, .reveal-up, .reveal-scale, .reveal-line');
-
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const delay = entry.target.dataset.delay
-              ? parseInt(entry.target.dataset.delay, 10)
-              : 0;
-            setTimeout(() => {
-              entry.target.classList.add('visible');
-            }, delay);
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
-    );
-
-    revealEls.forEach((el) => observer.observe(el));
-  } else {
-    revealEls.forEach((el) => el.classList.add('visible'));
-  }
-
   // ---- Counter animation ----
   const stats = document.querySelectorAll('.stat-number[data-count]');
   let counted = false;
@@ -153,7 +127,7 @@ document.addEventListener('DOMContentLoaded', () => {
   window.addEventListener('scroll', runCounters, { passive: true });
   runCounters();
 
-  // ---- HERO SLIDESHOW (3 imagens automáticas) ----
+  // ---- HERO SLIDESHOW ----
   const heroSlides = document.querySelectorAll('.hero-slide');
   const heroDots = document.querySelectorAll('.hero-dot');
   const SLIDE_INTERVAL = 5000;
@@ -167,7 +141,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
     heroDots.forEach((dot, i) => {
       dot.classList.remove('active');
-      // Forçar reinício da animação da barra
       if (i === index) {
         void dot.offsetWidth;
         dot.classList.add('active');
@@ -199,21 +172,17 @@ document.addEventListener('DOMContentLoaded', () => {
   if (heroSlides.length > 1) {
     startSlideshow();
 
-    // Click nos indicadores
     heroDots.forEach((dot, i) => {
       dot.addEventListener('click', () => {
         setActiveSlide(i);
-        // Reinicia temporizador
         startSlideshow();
       });
     });
 
-    // Pausar ao passar o rato no hero (desktop)
     if (hero) {
       hero.addEventListener('mouseenter', () => { isPaused = true; });
       hero.addEventListener('mouseleave', () => { isPaused = false; });
 
-      // Pausa quando o separador não está visível (economiza CPU)
       document.addEventListener('visibilitychange', () => {
         if (document.hidden) isPaused = true;
         else isPaused = false;

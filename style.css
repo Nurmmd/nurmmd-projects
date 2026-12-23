@@ -1,6 +1,5 @@
 /* ========================================
    NAMPULA SUPER MART — Premium Institutional Website
-   Distinctive · Professional · Animated
    ======================================== */
 
 :root {
@@ -32,8 +31,8 @@
   --radius-xl: 32px;
   --ease: cubic-bezier(.22,1,.36,1);
   --ease-out: cubic-bezier(.16,1,.3,1);
-  --font: 'DM Sans', 'Inter', system-ui, sans-serif;
-  --font-display: 'Fraunces', 'Playfair Display', Georgia, serif;
+  --font: 'Inter', system-ui, sans-serif;
+  --font-display: 'Playfair Display', Georgia, serif;
   --header-h: 80px;
 }
 
@@ -64,16 +63,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   max-width: 1180px;
   margin: 0 auto;
   padding: 0 28px;
-}
-
-/* ========== SCROLL PROGRESS ========== */
-.scroll-progress {
-  position: fixed;
-  top: 0; left: 0;
-  height: 3px; width: 0%;
-  background: linear-gradient(90deg, var(--green-600), var(--green-400));
-  z-index: 9999;
-  transition: width .1s linear;
 }
 
 /* ========== BUTTONS ========== */
@@ -108,13 +97,12 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 }
 .btn-primary:active { transform: translateY(-1px); }
 
-.btn-ghost {
-  background: rgba(255,255,255,.12);
+.btn-outline {
+  background: transparent;
   color: var(--white);
-  border: 1.5px solid rgba(255,255,255,.35);
-  backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(255,255,255,.5);
 }
-.btn-ghost:hover {
+.btn-outline:hover {
   background: var(--white);
   color: var(--green-800);
   border-color: var(--white);
@@ -171,38 +159,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   text-align: center;
   margin-bottom: 60px;
 }
-
-/* ========== REVEAL ANIMATIONS ========== */
-.reveal,
-.reveal-up,
-.reveal-scale,
-.reveal-line { opacity: 0; }
-
-.reveal {
-  transform: translateY(30px);
-  transition: opacity .8s var(--ease-out), transform .8s var(--ease-out);
-}
-.reveal.visible { opacity: 1; transform: translateY(0); }
-
-.reveal-up {
-  transform: translateY(50px);
-  transition: opacity .85s var(--ease-out), transform .85s var(--ease-out);
-}
-.reveal-up.visible { opacity: 1; transform: translateY(0); }
-
-.reveal-scale {
-  transform: scale(.92);
-  transition: opacity .8s var(--ease-out), transform .8s var(--ease-out);
-}
-.reveal-scale.visible { opacity: 1; transform: scale(1); }
-
-.reveal-line { display: block; overflow: hidden; }
-.reveal-line > span {
-  display: block;
-  transform: translateY(110%);
-  transition: transform .9s var(--ease-out);
-}
-.reveal-line.visible > span { transform: translateY(0); }
 
 /* ========== HEADER ========== */
 .header {
@@ -333,6 +289,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .menu-toggle.active span:nth-child(2) { opacity: 0; transform: scaleX(0); }
 .menu-toggle.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
 
+/* ========== MOBILE MENU (FUNDO DESFOCADO E OPACO) ========== */
 .mobile-menu {
   position: fixed;
   inset: 0;
@@ -343,17 +300,32 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   pointer-events: none;
   visibility: hidden;
 }
+
 .mobile-menu-bg {
   position: absolute;
   inset: 0;
-  background: var(--green-950);
+  background: rgba(6, 36, 28, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   opacity: 0;
   transition: opacity .5s var(--ease);
 }
-.mobile-menu.open { pointer-events: auto; visibility: visible; }
-.mobile-menu.open .mobile-menu-bg { opacity: 1; }
 
-.mobile-nav { position: relative; text-align: center; z-index: 1; }
+.mobile-menu.open {
+  pointer-events: auto;
+  visibility: visible;
+}
+
+.mobile-menu.open .mobile-menu-bg {
+  opacity: 1;
+}
+
+.mobile-nav {
+  position: relative;
+  text-align: center;
+  z-index: 1;
+  padding: 0 24px;
+}
 .mobile-nav ul { margin-bottom: 40px; }
 .mobile-nav li { margin-bottom: 4px; }
 
@@ -361,8 +333,9 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   display: block;
   padding: 14px 24px;
   font-size: 1.5rem;
-  font-weight: 500;
+  font-weight: 600;
   color: var(--white);
+  text-shadow: 0 2px 12px rgba(0,0,0,.45);
   opacity: 0;
   transform: translateY(30px);
   transition: all .5s var(--ease);
@@ -467,24 +440,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 
 .hero-dot:hover { background: rgba(255,255,255,.6); }
 
-.hero-shapes { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 2; }
-
-.shape {
-  position: absolute;
-  border-radius: 50%;
-  background: rgba(37,184,130,.08);
-  animation: floatShape 12s ease-in-out infinite;
-}
-.shape-1 { width: 400px; height: 400px; top: -10%; right: -5%; animation-delay: 0s; }
-.shape-2 { width: 250px; height: 250px; bottom: 10%; left: 5%; animation-delay: -4s; }
-.shape-3 { width: 180px; height: 180px; top: 40%; right: 20%; animation-delay: -8s; }
-
-@keyframes floatShape {
-  0%, 100% { transform: translate(0,0) scale(1); }
-  33% { transform: translate(20px,-30px) scale(1.05); }
-  66% { transform: translate(-15px,15px) scale(.95); }
-}
-
 .hero-content {
   position: relative;
   z-index: 4;
@@ -535,42 +490,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   flex-wrap: wrap;
   gap: 14px;
 }
-
-.hero-right { display: flex; justify-content: flex-end; }
-
-.hero-card {
-  background: rgba(255,255,255,.1);
-  backdrop-filter: blur(20px);
-  border: 1px solid rgba(255,255,255,.18);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  max-width: 280px;
-  transition: transform .5s var(--ease), box-shadow .5s;
-}
-.hero-card:hover {
-  transform: translateY(-8px) rotate(1deg);
-  box-shadow: 0 20px 50px rgba(0,0,0,.3);
-}
-
-.hero-card-img { height: 180px; overflow: hidden; }
-.hero-card-img img {
-  width: 100%; height: 100%;
-  object-fit: cover;
-  transition: transform .6s var(--ease);
-}
-.hero-card:hover .hero-card-img img { transform: scale(1.1); }
-
-.hero-card-body { padding: 18px 20px; }
-.hero-card-label {
-  display: block;
-  font-size: .75rem;
-  font-weight: 600;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: var(--green-400);
-  margin-bottom: 4px;
-}
-.hero-card-body p { font-size: .9rem; color: rgba(255,255,255,.8); }
 
 .hero-scroll {
   position: absolute;
@@ -739,7 +658,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   color: var(--gray-400);
 }
 
-/* ========== ADVANTAGES (com mais animações leves) ========== */
+/* ========== ADVANTAGES ========== */
 .advantages {
   padding: 120px 0;
   background: var(--green-900);
@@ -794,7 +713,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   isolation: isolate;
 }
 
-/* Hover: elevação + brilho diagonal suave */
 .advantage-card::before {
   content: '';
   position: absolute;
@@ -893,7 +811,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   overflow: hidden;
   cursor: default;
 }
-.gallery-item--tall { grid-row: span 2; }
+.gallery-item--large { grid-column: span 2; grid-row: span 2; }
 .gallery-item--wide { grid-column: span 2; }
 
 .gallery-item img {
@@ -950,6 +868,11 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   bottom: -20%; left: -5%;
   background: rgba(255,255,255,.05);
   animation: floatShape 12s ease-in-out infinite reverse;
+}
+@keyframes floatShape {
+  0%, 100% { transform: translate(0,0) scale(1); }
+  33% { transform: translate(20px,-30px) scale(1.05); }
+  66% { transform: translate(-15px,15px) scale(.95); }
 }
 
 .cta-content { position: relative; z-index: 1; }
@@ -1099,7 +1022,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   margin-bottom: 28px;
 }
 
-/* ---- BOTÕES DE REDES SOCIAIS MAIORES ---- */
 .social-links {
   display: flex;
   flex-direction: column;
@@ -1123,18 +1045,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   border: 1px solid transparent;
 }
 
-.social-btn::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(135deg, rgba(255,255,255,.2), transparent);
-  opacity: 0;
-  transition: opacity .4s var(--ease);
-  pointer-events: none;
-}
-
-.social-btn:hover::after { opacity: 1; }
-
 .social-btn svg {
   width: 28px; height: 28px;
   flex-shrink: 0;
@@ -1152,12 +1062,10 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   transform: rotate(-12deg) scale(1.15);
 }
 
-/* Hover específico por rede (mantendo identidade verde) */
 .social-btn--fb:hover { background: var(--green-800); box-shadow: 0 12px 32px rgba(20,92,69,.35); }
 .social-btn--ig:hover { background: var(--green-700); box-shadow: 0 12px 32px rgba(26,122,90,.35); }
 .social-btn--wa:hover { background: var(--green-600); box-shadow: 0 12px 32px rgba(31,155,111,.38); }
 
-/* ---- PARTILHA MAIOR ---- */
 .share-box {
   padding-top: 28px;
   border-top: 1px solid var(--gray-100);
@@ -1189,16 +1097,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   overflow: hidden;
   border: 1px solid transparent;
 }
-
-.share-btn::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(circle at center, rgba(255,255,255,.25), transparent 70%);
-  opacity: 0;
-  transition: opacity .4s;
-}
-.share-btn:hover::after { opacity: 1; }
 
 .share-btn svg {
   width: 24px; height: 24px;
@@ -1332,8 +1230,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 /* ========== RESPONSIVE ========== */
 @media (max-width: 1024px) {
   .hero-content { grid-template-columns: 1fr; gap: 40px; }
-  .hero-right { justify-content: flex-start; }
-  .hero-card { max-width: 260px; }
   .hero-slider-dots { right: 24px; bottom: 100px; }
 
   .categories-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1343,7 +1239,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     grid-template-columns: repeat(2, 1fr);
     grid-auto-rows: 220px;
   }
-  .gallery-item--tall { grid-row: span 1; }
+  .gallery-item--large { grid-column: span 2; grid-row: span 1; }
   .gallery-item--wide { grid-column: span 2; }
 
   .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
@@ -1356,7 +1252,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .menu-toggle { display: flex; }
 
   .hero-content { padding: 110px 20px 90px; }
-  .hero-right { display: none; }
   .hero-slider-dots { right: 16px; bottom: 96px; }
   .hero-dot { width: 22px; }
   .hero-dot.active { width: 36px; }
@@ -1370,6 +1265,7 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .advantages-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
 
   .gallery-grid { grid-template-columns: 1fr; grid-auto-rows: 240px; }
+  .gallery-item--large { grid-column: span 1; grid-row: span 1; }
   .gallery-item--wide { grid-column: span 1; }
 
   .contact-grid { grid-template-columns: 1fr; }
@@ -1409,11 +1305,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     animation-iteration-count: 1 !important;
     transition-duration: .01ms !important;
   }
-  .reveal, .reveal-up, .reveal-scale, .reveal-line {
-    opacity: 1;
-    transform: none;
-  }
-  .reveal-line > span { transform: none; }
   .hero-slide { transition: none; }
   .hero-slide.active .hero-img { transform: none; }
 }
